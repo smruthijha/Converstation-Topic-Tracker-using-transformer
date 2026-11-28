@@ -60,14 +60,6 @@ header {
 
 /* Sidebar */
 
-section[data-testid="stSidebar"] {
-    background: linear-gradient(
-        180deg,
-        #111a30,
-        #0b1120
-    );
-    border-right: 1px solid #273451;
-}
 
 /* ================================
    PROFESSIONAL SIDEBAR NAVIGATION
