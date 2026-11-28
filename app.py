@@ -836,6 +836,26 @@ if page == "Overview":
 # =====================================================
 
 elif page == "Analyze Conversation":
+    
+    SAMPLE_CONVERSATION = """
+        User: I am preparing for my Natural Language Processing examination.
+        Assistant: Which topics are you currently studying?
+        User: I am learning about transformers, word embeddings, tokenization and text classification.
+        Assistant: You should also practice TF-IDF, Bag of Words and sentiment analysis.
+        User: I need to improve my understanding of semantic similarity.
+
+        User: I am also searching for internship opportunities in AI and machine learning.
+        Assistant: Have you explored any internship platforms?
+        User: I have been looking at LinkedIn, Internshala and Wellfound.
+        Assistant: You should also build practical projects to strengthen your portfolio.
+        User: I am planning to develop an AI-powered chatbot as my next project.
+
+        User: Our university is organizing a technology festival next month.
+        Assistant: That sounds interesting. What activities are planned?
+        User: There will be coding competitions, project exhibitions and technical workshops.
+        Assistant: Are you planning to participate?
+        User: Yes, I want to showcase my AI project and participate in the coding competition.
+    """
 
     show_hero(
         "Analyze Conversation",
@@ -844,11 +864,29 @@ elif page == "Analyze Conversation":
     )
 
     st.markdown("## Input Workspace")
+    
+    sample_col1, sample_col2 = st.columns([1, 2])
+    
+    with sample_col1:
+        if st.button(
+            "✨ Try Sample Conversation",
+            use_container_width=True
+        ):
+            st.session_state["conversation_input"] = SAMPLE_CONVERSATION
+            st.session_state["input_method"] = "Paste Conversation"
+            st.rerun()
+        
+        with sample_col2:
+            st.caption(
+                "New to Nexus AI? Load a sample conversation "
+                "to test topic detection and summarization."
+            )
 
     input_method = st.radio(
         "Choose your input method",
         ["Paste Conversation", "Upload TXT File"],
-        horizontal=True
+        horizontal=True,
+        key="input_method"
     )
 
     conversation = ""
