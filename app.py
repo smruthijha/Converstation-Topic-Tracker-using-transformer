@@ -1387,7 +1387,7 @@ st.markdown("""
         Transformer-Based Topic Detection and Segmentation
     </p>
     <p style="font-size:11px;">
-        Built by Smruthu Jha using Python • Streamlit • Sentence Transformers • FLAN-T5
+        Built by Smruthi Jha using Python • Streamlit • Sentence Transformers • FLAN-T5
     </p>
 </div>
 """, unsafe_allow_html=True)
