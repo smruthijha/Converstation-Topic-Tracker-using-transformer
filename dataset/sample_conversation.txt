@@ -1,0 +1,38 @@
+
+Person A: Good morning everyone. We need to discuss
+our upcoming semester examinations.
+
+Person B: Yes, I think we should start preparing
+for Natural Language Processing.
+
+Person C: I have already started studying BERT,
+word embeddings and attention mechanisms.
+
+Person A: We should also revise Operating Systems.
+CPU scheduling and process management are important.
+
+Person B: I agree. We can prepare a study timetable
+and divide the subjects among ourselves.
+
+Person A: Now let's discuss internship opportunities.
+
+Person B: I am searching for internships in
+Artificial Intelligence and Machine Learning.
+
+Person C: I am more interested in web development
+and software engineering internships.
+
+Person A: We should improve our resumes and
+upload our projects to GitHub.
+
+Person B: That sounds good. We can also prepare
+for technical interviews together.
+
+Person C: By the way, what are your plans for
+the upcoming college fest?
+
+Person A: I am interested in participating in
+the photography competition.
+
+Person B: I would like to participate in
+the coding competition.
