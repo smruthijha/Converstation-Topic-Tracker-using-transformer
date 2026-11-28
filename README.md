@@ -7,9 +7,9 @@
   <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Transformers-Hugging%20Face-yellow?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/NLP-AI-purple?style=for-the-badge" />
-</p>
 
-### 🚀 [Live Demo](https://cpu-scheduler-visulaizer.streamlit.app/) &nbsp;|&nbsp; 📂 [Repository](https://github.com/smruthijha/cpu-scheduling-visualizer)
+  ### 🚀 [Live Demo](https://smruthi-coverstation-topic-tracker.streamlit.app/) &nbsp;
+</p>
 
 ---
 
