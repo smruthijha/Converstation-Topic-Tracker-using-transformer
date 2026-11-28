@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/NLP-AI-purple?style=for-the-badge" />
 </p>
 
-### 🚀 [Live Demo](https://smruthi-coverstation-topic-tracker.streamlit.app/) &nbsp;
+### 🚀 [Live Demo](https://cpu-scheduler-visulaizer.streamlit.app/) &nbsp;|&nbsp; 📂 [Repository](https://github.com/smruthijha/cpu-scheduling-visualizer)
 
 ---
 
