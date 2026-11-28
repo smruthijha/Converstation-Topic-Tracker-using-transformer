@@ -248,7 +248,7 @@ Displays report previews and allows users to export the results as CSV.
 
 ## 👩‍💻 Developer
 
-**Developed as an individual AI/ML capstone project.**
+**Developed by **Smruthi Jha****
 
 Focused on applying Natural Language Processing, Transformer architectures, semantic analysis and interactive data visualization to real-world conversation understanding.
 
